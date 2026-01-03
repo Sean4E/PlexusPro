@@ -1,0 +1,23 @@
+# OS
+nul
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender
+*.blend1
+*.blend2
+
+# Claude
+.claude/
+
+# Zip files (will be generated on release)
+*.zip
