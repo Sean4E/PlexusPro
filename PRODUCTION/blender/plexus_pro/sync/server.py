@@ -196,7 +196,9 @@ class WebSocketServer:
             client_socket.send(response.encode())
 
             # Add to clients list
+            print(f"[PlexusPro WS] Adding client. List size before: {len(self.clients)}")
             self.clients.append((client_socket, 'web'))
+            print(f"[PlexusPro WS] Client added. List size after: {len(self.clients)}")
 
             # Send welcome message
             self._send_to_client(client_socket, create_welcome_message())
